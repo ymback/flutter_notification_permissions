@@ -15,7 +15,7 @@ plugins {
 
 android {
     namespace 'com.vanethos.notification_permissions'
-    compileSdkVersion 29
+    compileSdkVersion 31
 
     defaultConfig {
         minSdkVersion 16
